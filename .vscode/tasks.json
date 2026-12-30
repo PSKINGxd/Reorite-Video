@@ -15,7 +15,7 @@
                 "-DCMAKE_BUILD_TYPE=Debug"
             ],
             "options": {
-                "cwd": "${workspaceFolder}"
+                "cwd": "${fileDirname}"
             },
             "problemMatcher": [],
             "detail": "Configure Reorite Engine using CMake and Ninja"

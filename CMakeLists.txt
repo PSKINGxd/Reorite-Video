@@ -9,11 +9,7 @@ find_package(SDL2 CONFIG REQUIRED)
 
 set(LIBVLC_ROOT "" CACHE PATH "libVLC SDK directory")
 
-find_path(LIBVLC_INCLUDE_DIR
-    vlc/vlc.h
-    HINTS "${LIBVLC_ROOT}/include"
-    REQUIRED
-)
+find_path(LIBVLC_INCLUDE_DIR vlc/vlc.h HINTS "${LIBVLC_ROOT}/include" REQUIRED)
 
 find_library(LIBVLC_LIBRARY
     NAMES libvlc vlc
